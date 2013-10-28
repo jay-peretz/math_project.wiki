@@ -2,7 +2,13 @@ A directory of the directives available through the MS-Expression interface.
 
 ms-string
 
-ms-frac
+ms-fraction
+
+ms-equiv
+
+ms-exponent
+
+ms-image
 
 ms-input
 
