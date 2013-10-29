@@ -1,0 +1,1 @@
+Welcome to the SRJC Math lab project.    These pages will help developers collaborate and document the Javascript development environment and tools.   
