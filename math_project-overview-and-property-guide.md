@@ -26,7 +26,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***8b) pre-process strings written in the math_project language that appear in the problem set problem data so that they only require the usual 2 instead of 4 backslashes (pre() in 'data-utils.js', example problem set 11.1);
 
-***8c) flip the variables in subsequent problem steps according to the answer given in a previous problem step (flip() in 'problem-data.js', example problem set 16.4- see also 10c);
+***8c) flip the variables in subsequent problem steps according to the answer given in a previous problem step (flip() in 'problem-data.js', example problem set 16.4- see also 10c, below);
 
 9) The service 'ms-parser.js' translates strings of terms in the math_project language, each term consisting of a double back-slash followed by a tag name followed by parameters in curly braces, into values on the scope that are entered in the templates provided by the directives that define the tag name to the parser.
 
