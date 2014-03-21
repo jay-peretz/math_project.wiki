@@ -12,7 +12,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 6) The 'ms-panel-group.js' directive controls which problem or workbook panel is displayed (using the '\<ms-panel>' tag in the partial 'ms-panel-group.html').  The 'ms-panel-group.js' directive also controls the response to the 'panelDone' event (including the closing of the modal in the modal tag on the index page), along with the broadcast of the 'answerBtn' event to ms-panel.js (which broadcasts a 'setAnswerBtn' event to ms-controls.js) and some of the focus and help event logic. 
 
-***6a) A problem data object property 'answerBtn' inhibits the display of the "check answer" button outside of the help display, and changes the label of the 'check answer' button to 'next' in the help display (or the value supplied), for all the panels of a problem.  See problem 1.3 for an example.
+***6a) A problem data object property 'answerBtn' inhibits the display of the "check answer" button outside of the help display, and changes the label of the 'check answer' button to 'next' in the help display (or to the value supplied), for all the panels of a problem.  See problem 1.3 for an example.
 
 ***6b) The modal display is set by the addition of both a 'modalButton' property and a 'modalText' property on the controls section of the problem data template.  The 'modalButton' property contains the modal button label text, and the 'modalText' property contains whatever is to be displayed when the button is clicked. See problem 23.1 for an example.
 
