@@ -1,6 +1,6 @@
 The project uses angularjs to build out the page in the browser.  The flow of code is something like this:
 
-1) index371.html (or index372.html), initial page; engages angularjs through "angular.bootstrap(document, ['mathSkills']);" in the file loader code and "<div ng-view></div>" in the page html.
+1) index371.html (or index372.html), initial page; engages angularjs through \"angular.bootstrap(document, ['mathSkills']);\" in the file loader code and \"<div ng-view></div>\" in the page html.
 
 2) angularjs looks for an angular module called 'mathSkills', which it finds in the "js" folder in the 'mathSkills.js' file.  'mathSkills.services' is injected into the mathSkills module here, and the other services are defined with respect to 'mathSkills.services' ('mathSkills.services.js' is empty, but necessary to angularjs). 
 
