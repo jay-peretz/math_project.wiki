@@ -16,7 +16,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***6b) The modal display is set by the addition of both a 'modalButton' property and a 'modalText' property on the controls section of the problem data template.  The 'modalButton' property contains the modal button label text, and the 'modalText' property contains whatever is to be displayed when the button is clicked. See problem 23.1 for an example.
 
-7) the 'ms-panel.js' directive brings in the 'ms-panel.html' partial, and here we see the layout typical of the math project, with an 'ms-expression' tag receiving the problem portion of the problem data, another 'ms-expression' tag receiving the answer portion, and a 'ms-controls' tag for the controls on the right-hand side of the page.  Likewise there is an 'ms-expression' tag for the help-panel span, and an ms-controls tag for the help panel'.  
+7) the 'ms-panel.js' directive brings in the 'ms-panel.html' partial, and here we see the layout typical of the math project, with an 'ms-expression' tag receiving the problem portion of the problem data, another 'ms-expression' tag receiving the answer portion, and a 'ms-controls' tag for the controls on the right-hand side of the page.  Likewise there is an 'ms-expression' tag for the help-panel span, and an ms-controls tag for the help panel.  
 
 ***7a) The function 'fixBottomRight' that is called from 'ms-panel.html' in the '<ms-controls> tag is in ms-controls.js, and looks for a property 'fixBottomRight' that can be supplied on the 'controls' section of the problem data template (if true, the controls are moved to the bottom-right hand corner of the screen).  See problems g.3 or h.3 for an example.
 
