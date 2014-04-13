@@ -16,7 +16,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***6b) The modal display is set by the addition of both a 'modalButton' property and a 'modalText' property on the controls section of the problem data template.  The 'modalButton' property contains the modal button label text, and the 'modalText' property contains whatever is to be displayed when the button is clicked. See problem 23.1 for an example.
 
-***6c) A property of "stepwiseNextProblem": true in the controls section of problem data changes the label of the "check answer" button in the last workbook step to "next problem" (example 20.3).
+***6c) A property of "stepwiseNextProblem": true in the controls section of problem data changes the label of the "check answer" button in the last workbook step to "next problem" (example 20.3).  If the property is "stepwiseNextProblem": "Check Answer", the answerBtn: 'noAnswer" property in the problem data can be overridden for this step only so that a "Check Answer" button will appear.
 
 7) the 'ms-panel.js' directive brings in the 'ms-panel.html' partial, and here we see the layout typical of the math project, with an 'ms-expression' tag receiving the problem portion of the problem data, another 'ms-expression' tag receiving the answer portion, and a 'ms-controls' tag for the controls on the right-hand side of the page.  Likewise there is an 'ms-expression' tag for the help-panel span, and an ms-controls tag for the help panel.  
 
@@ -41,6 +41,8 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 ***10c) The 'input.js' and 'fraction.js' directives are set up to allow the tags to include an array of multiple possible answers separated by commas as the parameter.  If multiple inputs are present, the answers from the same position in the array of each input are corresponded in determining a true or false response to "check answer".  This mechanism is used, for example, in the step prior to the workbook steps that employ flip (as in the fractions with 'select' tags, problem 16.4).  
 
 ***10d) The 'pan.js' directive allows for a 'pan' tag to be added, the first two parameters of which represent the number of bootstrap spans for the problem and answer sections of the panel display (respectively), and the last parameter of which contains the string in the math_project language representing the contents of the problem or answer section where the 'pan' tag is employed.  Pan affects both the problem and answer sections, even though it's only added to one or the other (for example in problems 10.5 and 23.1).  
+
+***10e) The "enlarge-operator.js" filter is employed in ms-string.js and ms-fraction.js to convert and enlarge any operators that may appear in these tags (*, /, +, -); see example in problem set 372 b.1 help.
 
 That's a cursory overview of how the project works, and some of the tools that have been arrived at to allow particular problem displays and problem threads in the project.
 
