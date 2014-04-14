@@ -16,7 +16,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***6b) The modal display is set by the addition of both a 'modalButton' property and a 'modalText' property on the controls section of the problem data template.  The 'modalButton' property contains the modal button label text, and the 'modalText' property contains whatever is to be displayed when the button is clicked. See problem 23.1 for an example.
 
-***6c) A property of "stepwiseNextProblem": true in the controls section of problem data changes the label of the "check answer" button in the last workbook step to "next problem" (example 20.3).  If the property is "stepwiseNextProblem": "Check Answer", the answerBtn: 'noAnswer" property in the problem data can be overridden for this step only so that a "Check Answer" button will appear.
+***6c) A property of "stepwiseNextProblem": true in the controls section of problem data changes the label of the "check answer" button in the last workbook step to "next problem" (example 20.3).  If the property is "stepwiseNextProblem": "Check Answer", the answerBtn: 'noAnswer" property in the problem data is overridden for this step only so that a "Check Answer" button will appear.
 
 7) the 'ms-panel.js' directive brings in the 'ms-panel.html' partial, and here we see the layout typical of the math project, with an 'ms-expression' tag receiving the problem portion of the problem data, another 'ms-expression' tag receiving the answer portion, and a 'ms-controls' tag for the controls on the right-hand side of the page.  Likewise there is an 'ms-expression' tag for the help-panel span, and an ms-controls tag for the help panel.  
 
