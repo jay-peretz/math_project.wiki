@@ -46,7 +46,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***10e) The "enlarge-operator.js" filter is employed in ms-string.js and ms-fraction.js to convert and enlarge any operators that may appear in these tags (*, /, +, -); see example in problem set 372 b.1 help.
 
-All directives, services, and filters must be represented in both index files, and are loaded by an angular loader taken from the online angular tutorial.  All css files are imported in app.css in the css file.  All problem data files are represented in three places in the app/js/services course-data.js (371) and course-data2.js (372) files.
+All directives, services, and filters must be represented in both index files, and are loaded by an angular loader taken from the online angular tutorial.  All css files are imported in app.css in the css file.  All problem data files are represented in three places in the app/js/services course-data.js (371) and course-data2.js (372) files, as well as in the appropriate index file.
 
 That's a cursory overview of how the project works, and some of the tools that have been arrived at to allow particular problem displays and problem threads in the project.
 
