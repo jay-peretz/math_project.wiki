@@ -22,6 +22,8 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***7a) The function 'fixBottomRight' that is called from 'ms-panel.html' in the 'ms-controls' tag is in ms-controls.js, and looks for a property 'fixBottomRight':true that can be supplied on the 'controls' section of the problem data template (if true, the controls are moved to the bottom-right hand corner of the screen).  See problems g.3 or h.3 for an example.
 
+***7b) The variable "fixHelpClass" in the help panel "ms-controls" tag is set to css classes in ms-controls.js, which looks for a property "fixHelpControls": true that can be supplied on the 'controls' section of the problem data template (if true, the controls in the help panel are fixed in position so that they remain on the screen as the help panel is scrolled).  See problem 22.2 for an example.
+
 8) The 'ms-expression.js' directive receives the problem data (via the 'data-utils.js', 'directive.utils.js', 'problem-data.js', and 'parser.js' services) and puts the manipulated and parsed 'expected' value to the page.  The services include functions that can:
 
 ***8a) shuffle the problem data set problem order (shuffleArraySections() in 'data-utils.js', example problem set 16.4);
@@ -43,6 +45,8 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 ***10d) The 'pan.js' directive allows for a 'pan' tag to be added, the first two parameters of which represent the number of bootstrap spans for the problem and answer sections of the panel display (respectively), and the last parameter of which contains the string in the math_project language representing the contents of the problem or answer section where the 'pan' tag is employed.  Pan affects both the problem and answer sections, even though it's only added to one or the other (for example in problems 10.5 and 23.1).  
 
 ***10e) The "enlarge-operator.js" filter is employed in ms-string.js and ms-fraction.js to convert and enlarge any operators that may appear in these tags (*, /, +, -); see example in problem set 372 b.1 help.
+
+All directives, services, and filters must be represented in the index files, and are loaded by an angular loader taken from the online angular tutorial.  All css files are imported in app.css in the css file.  All problem data files are represented in three places in the app/js/services course-data.js (371) and course-data2.js (372) files.
 
 That's a cursory overview of how the project works, and some of the tools that have been arrived at to allow particular problem displays and problem threads in the project.
 
