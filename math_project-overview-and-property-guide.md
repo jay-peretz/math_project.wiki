@@ -22,7 +22,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***7a) The function 'fixBottomRight' that is called from 'ms-panel.html' in the 'ms-controls' tag is in ms-controls.js, and looks for a property 'fixBottomRight':true that can be supplied on the 'controls' section of the problem data template (if true, the controls are moved to the bottom-right hand corner of the screen).  See problems g.3 or h.3 for an example.
 
-***7b) The variable "fixHelpClass" in the help panel "ms-controls" tag is set to css classes in ms-controls.js, which looks for a property "fixHelpControls": true that can be supplied on the 'controls' section of the problem data template (if true, the controls in the help panel are fixed in position so that they remain on the screen as the help panel is scrolled).  See problem 22.2 for an example.
+***7b) The variable "fixHelpClass" in the help panel "ms-controls" tag in 'ms-panel.html' is for css classes set by ms-controls.js, which looks for a property "fixHelpControls": true that can be supplied on the 'controls' section of the problem data template (if true, the controls in the help panel are fixed in position so that they remain on the screen as the help panel is scrolled).  See problem 22.2 for an example.
 
 8) The 'ms-expression.js' directive receives the problem data (via the 'data-utils.js', 'directive.utils.js', 'problem-data.js', and 'parser.js' services) and puts the manipulated and parsed 'expected' value to the page.  The services include functions that can:
 
