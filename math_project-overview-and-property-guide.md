@@ -48,12 +48,13 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***10f) The angular.js file in lib/angular was modified 18 April 2014 at line 14636 from ".text(option.label);" to ".html(option.label);", to enable exponents as superscript in a select box (using html such as:  sup2;).  
 
+***10g) The "\\image" tag adds the path in its first parameter to "img/math_project_images/", and creates an <img> element that is put to the page.  Optional second "alt", third "width", and fourth "height" parameters can be included as of 20Jun2014 (the width and height are added both as attributes and as an inline style override).
+
 All directives, services, and filters must be represented in both index files, and are loaded by an angular loader taken from the online angular tutorial.  All css files are imported in app.css in the css file.  All problem data files are represented in three places in the app/js/services course-data.js (371) and course-data2.js (372) files, as well as in the appropriate index file.
 
 CSS that overrides Bootstrap classes is in app.css.
 
 That's a cursory overview of how the project works, and some of the tools that have been arrived at to allow particular problem displays and problem threads in the project.
-
 
 
 
