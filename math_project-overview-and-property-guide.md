@@ -1,6 +1,6 @@
 The project uses angularjs to build out the page in the browser.  The flow of code is something like this:
 
-1) The file index371.html (or index372.html) is the initial page.  This page engages angularjs through "angular.bootstrap(document, ['mathSkills']);" in the file loader code and "div ng-view" in the page html.
+1) The file index371.html (or index372.html) is the initial page.  This page engages angularjs through "angular.bootstrap(document, ['mathSkills','mathSkills.services']);" in the file loader code and "div ng-view" in the page html.
 
 2) The angularjs code looks for an angular module called 'mathSkills', which it finds in the "js" folder in the 'mathSkills.js' file.  The file 'mathSkills.services' is injected into the mathSkills module here, and the other services are defined with respect to 'mathSkills.services' ('mathSkills.services.js' is empty, but necessary to angularjs). 
 
@@ -53,7 +53,6 @@ All directives, services, and filters must be represented in both index files, a
 CSS that overrides Bootstrap classes is in app.css.
 
 That's a cursory overview of how the project works, and some of the tools that have been arrived at to allow particular problem displays and problem threads in the project.
-
 
 
 
