@@ -44,7 +44,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***10d) The 'pan.js' directive allows for a 'pan' tag to be added, the first two parameters of which represent the number of bootstrap spans for the problem and answer sections of the panel display (respectively), and the last parameter of which contains the string in the math_project language representing the contents of the problem or answer section where the 'pan' tag is employed.  Pan affects both the problem and answer sections, even though it's only added to one or the other (for example in problems 10.5 and 23.1).  
 
-***10e) The "enlarge-operator.js" filter is employed in ms-string.js and ms-fraction.js to convert and enlarge any operators that may appear in these tags (*, /, +, -); see example in problem set 372 b.1 help.
+***10e) The "enlarge-operator.js" filter is employed in ms-string.js and ms-fraction.js to convert and enlarge any operators that may appear in these tags (*, =, +, -); see example in problem set 372 b.1 help.  The enlarge-ops.js filter also will convert a forward slash to ÷ and enlarge it provide the forward slash is not followed by a letter; it will enlarge a period if and only if the period is followed by a number; and it will enlarge left and right parenthesis provided the parenthesis is the only character in the string tag (see n.1).  
 
 ***10f) The angular.js file in lib/angular was modified 18 April 2014 at line 14636 from ".text(option.label);" to ".html(option.label);", to enable exponents as superscript in a select box (using html such as:  sup2;).  
 
@@ -55,7 +55,6 @@ All directives, services, and filters must be represented in both index files, a
 CSS that overrides Bootstrap classes is in app.css.
 
 That's a cursory overview of how the project works, and some of the tools that have been arrived at to allow particular problem displays and problem threads in the project.
-
 
 
 
