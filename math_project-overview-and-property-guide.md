@@ -50,6 +50,8 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***10g) The "\\image" tag adds the path in its first parameter to "img/math_project_images/", and creates an <img> element that is put to the page.  Optional second "alt", third "width", and fourth "height" parameters can be included as of 20Jun2014 (the width and height are added both as attributes and as an inline style override).
 
+***10h) The "\\fracstr" tag will not add commas to numbers over 999.  The tag suffixes non-breaking spaces to negative numbers so that when the "size" function computes the size of numerator and denominator, the numbers in the numerator are centered over the numbers in the denominator.  The \\fracstr tag should only be used for the numerator and denominators of fractions (not the whole number part) due to this addition of space behind negative numbers.
+
 All directives, services, and filters must be represented in both index files, and are loaded by an angular loader taken from the online angular tutorial.  All css files are imported in app.css in the css file.  All problem data files are represented in three places in the app/js/services course-data.js (371) and course-data2.js (372) files, as well as in the appropriate index file.
 
 CSS that overrides Bootstrap classes is in app.css.
