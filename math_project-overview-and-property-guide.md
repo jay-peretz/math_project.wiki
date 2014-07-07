@@ -36,7 +36,7 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 10) Also of note:
 
-***10a) The 'ms-wb.js' directive has the option to include 'end' as a parameter, in which case a correct answer in the material in the first parameter of the 'wb' tag will result in a "panelDone" event, regardless of ensuing problem or workbook steps (see example problem 16.4).
+***10a) The 'ms-wb.js' directive has the option to include 'end' as a parameter, in which case a correct answer in the material in the first parameter of the 'wb' tag will result in a "panelDone" event, regardless of ensuing problem or workbook steps (see example problem 16.4).  An exception to this would be the enclosure of a set of buttons inside a 'btngrp' tag (see 10i).
 
 ***10b) The 'ms-choose.js' directive allows a correct or incorrect answer in the prior workbook step to determine one of two possible strings in the math-project language to be displayed in this workbook step (see example problem 16.4).
 
@@ -52,11 +52,12 @@ The project uses angularjs to build out the page in the browser.  The flow of co
 
 ***10h) The "\\fracstr" tag will not add commas to numbers over 999 (unlike the "\\str" tag).  The tag suffixes non-breaking spaces to negative numbers so that when the "size" function computes the size of numerator and denominator, the numbers in the numerator are centered over the numbers in the denominator.  The \\fracstr tag should only be used for the numerator and denominators of fractions (not the whole number part) due to this addition of space behind negative numbers.
 
+***10i) The 'btngrp' tag prevents a 'panelDone' event when a button is clicked.  Clicking on a button inside a 'btngrp' colors the button according to correct or incorrect, but the panel does not advance without a click on 'check answer'.
+
 All directives, services, and filters must be represented in both index files, and are loaded by an angular loader taken from the online angular tutorial.  All css files are imported in app.css in the css file.  All problem data files are represented in three places in the app/js/services course-data.js (371) and course-data2.js (372) files, as well as in the appropriate index file.
 
 CSS that overrides Bootstrap classes is in app.css.
 
 That's a cursory overview of how the project works, and some of the tools that have been arrived at to allow particular problem displays and problem threads in the project.
-
 
 
